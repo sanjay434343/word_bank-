@@ -1,0 +1,13 @@
+{
+  "model": "dry-run",
+  "dim": 768,
+  "dtype": "float16",
+  "rows": 1600,
+  "missing_sources": [],
+  "shards": [
+    {
+      "id": 0,
+      "rows": 1600
+    }
+  ]
+}
